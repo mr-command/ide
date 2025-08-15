@@ -1,0 +1,78 @@
+.header{
+    border-color: 1px solid red;
+    background-color: rgb(0, 8, 35);
+    border-bottom: 1px solid rgb(22, 0, 102);
+}
+.aside{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: end;
+    border-color: 1px solid red;
+    background-color: rgb(0, 1, 20);
+    border-right: 1px solid rgb(22, 0, 102);
+}
+.main{
+    border-color: 1px solid red;
+    background-color: rgb(0, 1, 15);
+}
+.parent {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(9, 110px);
+    grid-column-gap: 0px;
+    grid-row-gap: 0px;
+}
+
+.header { grid-area: 1 / 1 / 2 / 7; }
+.aside { grid-area: 2 / 1 / 10 / 3; }
+.main { grid-area: 2 / 3 / 10 / 7; }
+
+
+textarea{
+    width: 99%;
+    height: 99%;
+    font-size: 20px;
+    color: aliceblue;
+    background-color: rgb(0, 1, 15);
+    border: none;
+}
+textarea:focus{
+    outline: none;
+}
+
+.q{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 400px;
+    height: 150px;
+    background-color: gray;
+    backdrop-filter: blur(10px);
+    margin-bottom: 20px;
+    border-radius: 30px;
+}
+.q-input{
+    color: white;
+    font-size: medium;
+    height: 50px;
+    border-radius: 20px;
+    border-width: 0;
+    background-color: rgb(107, 107, 107);
+}
+.q-input:focus{
+    outline: 1px solid white;
+}
+.q-input::placeholder{
+    font-size: medium;
+    color: white;
+}
+
+.q-submit{
+    width: 50px;
+    height: 50px;
+    border-radius: 100%;
+    color: black;
+    background-color: rgb(174, 255, 241);
+    border-width: 0;
+}

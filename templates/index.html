@@ -1,0 +1,43 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ide</title>
+    <!-- <link rel="stylesheet" href="{% static 'admin/css/style.css' %}"> -->
+    <link rel="stylesheet" href="{% static 'admin/css/base.css' %}"> 
+    <!-- <link rel="stylesheet" href="{% static 'admin/css/login.css' %}">
+    <link rel="stylesheet" href="{% static 'admin/css/darkmode.css' %}"> --> 
+</head>
+<body>
+  <div class="parent">
+    <div class="header"></div>
+
+    <div class="main">
+      <form action="compile/" method="get" id="formid">      <textarea rows="50" cols="200" name="textarea" id="txtarea" oninput="HighLightWord()"></textarea>
+      <input type="submit"></form>
+  </div> 
+
+  <!-- <script>
+function HighLightWord(){
+    var char_count = []
+    var textarea = document.getElementById('txtarea');
+    for(i=0;i<=textarea.value.length;i++){
+        if(textarea.value[i] == "d"){
+          char_count.push(textarea.value[i]);
+          console.log(char_count);
+            if(textarea.value[i] == "e"){
+              char_count.push(textarea.value[i]);
+              console.log(char_count);
+                if(textarea.value[i] == "f"){
+                    char_count.push(textarea.value[i]);
+                    console.log(char_count);
+                }
+            }
+        }
+    }
+}
+  </script> -->
+</body>
+</html>
